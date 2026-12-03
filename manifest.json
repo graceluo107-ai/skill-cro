@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-cro",
+  "skills": [
+    {
+      "folder": "cro",
+      "name": "cro",
+      "description": "When the user wants to optimize, improve, or increase conversions on any marketing page or form — including homepage, landing pages, pricing pages, feature pages, lead capture forms, or contact forms. Also use when the user says 'CRO,' 'conversion rate optimization,' 'this page isn't converting,' 'improve conversions,' 'why isn't this page working,' 'my landing page sucks,' 'form abandonment,' 'nobody's converting,' 'low conversion rate,' or 'this page needs work.' Use this even if the user just shares a URL and asks for feedback. For signup/registration flows, see signup. For post-signup activation, see onboarding. For popups/modals, see popups.",
+      "files": [
+        {
+          "path": "evals/evals.json",
+          "bytes": 7656,
+          "sha256": "62f3003602836e2b49d797ca582e7703629a6b07b131eb77b51b2bb39fe65775"
+        },
+        {
+          "path": "references/experiments.md",
+          "bytes": 7850,
+          "sha256": "bbcc356c0af36cfaa4556bf9e929deac30c65cafb37f909d7c51d4777fe254ca"
+        },
+        {
+          "path": "references/form.md",
+          "bytes": 10332,
+          "sha256": "49b8f29b3da1ae6510572288cad3eb1f3d43a969373443be98b38639746587e6"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 7114,
+          "sha256": "6e172cc38178c800ff41ceb097f36c6a1db8035fb88a1fee53043f8ec38a6f35"
+        },
+        {
+          "path": "UPSTREAM-LICENSE.txt",
+          "bytes": 1069,
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        }
+      ],
+      "licenses": [
+        "UPSTREAM-LICENSE.txt"
+      ]
+    }
+  ]
+}
